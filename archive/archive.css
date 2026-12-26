@@ -97,7 +97,8 @@ body.archive { background: #f6f8fc; color: #1e3048; }
 .lineup ul {
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
     padding: 0;
     margin: 10px 0 0;
     gap: 12px;
@@ -201,25 +202,30 @@ body.archive { background: #f6f8fc; color: #1e3048; }
     .edition-label { font-size: 11px; }
     .edition .overview { font-size: 16px; padding-block: 18px 12px; }
     .lineup { --speaker-size: 52px; }
-    .lineup ul { grid-template-columns: repeat(2, 1fr); }
-    .lineup li a {
+    .lineup ul:has(li:nth-child(4)) {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .lineup li a { font-size: 14px; }
+    .lineup-heading, .edition-links { font-size: 14px; }
+    .lineup-heading h3 { font-size: 16px; }
+}
+@container (330px < width <= 435px) {
+    .lineup ul:has(li:nth-child(4)) li a {
         display: flex;
         align-items: center;
         gap: 9px;
         text-align: left;
         margin: 0;
-        font-size: 14px;
     }
-    .lineup li a > :first-child { flex-shrink: 0; margin: 0; }
-    .lineup-heading, .edition-links { font-size: 14px; }
-    .lineup-heading h3 { font-size: 16px; }
+    .lineup ul:has(li:nth-child(4)) li a > :first-child { flex-shrink: 0; margin: 0; }
 }
 @container (max-width: 330px) {
+    .lineup ul { column-gap: 4px; }
     .lineup-heading { gap: 0 4px; }
     .lineup-heading, .edition-links { font-size: 13px; }
     .lineup-heading h3 { font-size: 14px; }
-    .lineup li a { display: block; margin: 0 auto; text-align: center; }
-    .lineup li a > :first-child { margin: 0 auto 6px; }
+    .lineup li a > :first-child { margin-bottom: 6px; }
 }
 @media (max-width: 1150px) {
     .roster { grid-template-columns: repeat(3, minmax(0, 1fr)); }
