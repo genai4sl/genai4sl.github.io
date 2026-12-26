@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340" height="180" viewBox="0 0 340 180" aria-hidden="true">
+  <defs>
+    <linearGradient id="sea-fade">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".10" stop-color="#fff" stop-opacity=".015"/>
+      <stop offset=".22" stop-color="#fff" stop-opacity=".36"/>
+      <stop offset=".37" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="sea-edge" maskUnits="userSpaceOnUse" x="0" y="0" width="340" height="180">
+      <path fill="url(#sea-fade)" d="M0 0H340V180H0Z"/>
+    </mask>
+    <linearGradient id="sea-sun" x2="0" y2="1">
+      <stop stop-color="#ffcf70"/><stop offset="1" stop-color="#ff9662"/>
+    </linearGradient>
+    <linearGradient id="sea-snow" x2=".18" y2="1">
+      <stop stop-color="#fffaf0"/><stop offset="1" stop-color="#c6e9f8"/>
+    </linearGradient>
+    <linearGradient id="sea-water" x2=".25" y2="1">
+      <stop stop-color="#96dce7"/><stop offset="1" stop-color="#43a9c9"/>
+    </linearGradient>
+    <linearGradient id="sea-glass" x2=".45" y2="1">
+      <stop stop-color="#5bc6d1"/><stop offset="1" stop-color="#3075a5"/>
+    </linearGradient>
+    <path id="sea-fir" d="M0-48L2-38 1-38 4-32 2-33 6-26 3-27 7-21 4-22 8-15 5-16 10-9 6-10 11-4 2-5 1 1H-1L-2-5-10-3-7-8-11-7-5-15-8-14-4-22-7-20-3-27-5-26-2-34-3-33Z"/>
+    <path id="sea-spokes" d="M-13 0H13M0-13V13M-9.2-9.2 9.2 9.2M-9.2 9.2 9.2-9.2"/>
+    <path id="sea-gull" d="M0 0Q4.4-.6 7.3 2.4Q10.1-2 16-1.6Q10.8-.4 7.5 4.9Q4.3 1.5 0 0Z"/>
+  </defs>
+  <g mask="url(#sea-edge)">
+    <!-- Air and low morning sun -->
+    <circle cx="113" cy="71" r="22" fill="url(#sea-sun)"/>
+    <g fill="#fff" opacity=".92">
+      <path d="M45 67Q51 63 68 63C74 55 82 54 89 60Q99 57 105 63Q120 64 125 66Z"/>
+      <path d="M245 49Q255 46 263 46Q271 37 281 42C289 29 306 31 311 42Q320 40 326 46Q342 47 349 49Z"/>
+      <path d="M274 54Q298 51 321 54Q308 56 274 54Z"/>
+      <path d="M104 40Q117 37 127 37Q133 30 140 34Q147 24 158 34Q167 33 172 37L192 39Z" opacity=".67"/>
+    </g>
+    <g fill="#285583">
+      <use xlink:href="#sea-gull" transform="translate(243 62) rotate(-11) scale(.86)"/>
+      <use xlink:href="#sea-gull" transform="translate(257 69) rotate(5) scale(.59)"/>
+      <use xlink:href="#sea-gull" transform="translate(170 47) rotate(12) scale(.62)"/>
+    </g>
+
+    <!-- Mount Rainier, broken summit and radial glaciers -->
+    <path fill="#97c9e4" d="M17 119L62 103 81 100 103 87 117 82 125 74 133 71 142 63 149 61 153 57 162 57 166 59 170 59 176 65 180 64 190 73 197 75 204 83 228 92 246 105 272 111V139H17Z"/>
+    <path fill="url(#sea-snow)" d="M70 106L100 88 116 81 124 74 132 70 142 62 149 60 153 56 163 56 167 58 171 58 176 64 181 63 190 72 197 74 205 82 223 90 202 86 194 82 199 89 180 79 186 88 172 78 168 72 170 83 181 97 163 87 158 78 146 99 147 86 142 90 143 82 130 94 134 84 118 95 125 85 108 91 96 100 102 93Z"/>
+    <path fill="#679fc7" d="M161 60L168 63 184 77 173 72 180 82 166 71 163 66 162 73 157 70ZM178 65L184 68 194 80 187 77ZM151 67L143 77 135 81 142 74ZM153 73L151 84 145 89ZM133 75L124 78 120 85Z"/>
+    <path fill="#548fb8" d="M166 73L169 82 187 96 181 87 201 100 189 86 211 97 201 88 239 102 247 116 177 111 162 88 155 94 161 79 167 90ZM110 102L138 84 127 97 140 91 136 102Z"/>
+    <path d="M95 100L132 81 117 91 139 80 129 93 116 98Z" fill="#e3f4fa"/>
+    <path fill="#80bfce" d="M15 115Q45 115 65 107L83 109 110 100 123 103 153 94 168 99 184 98 203 104 221 101 248 90 264 93 298 85 318 87 346 75V140H15Z"/>
+    <path fill="#fff" opacity=".63" d="M56 105Q72 101 93 102Q105 94 120 99Q144 98 157 101L129 102 116 105Z"/>
+    <path fill="#4fa1b5" d="M18 131L53 120 67 118 79 114 103 113 132 104 145 108 156 110 179 116 194 113 214 118 246 104 280 108 342 96V145H18Z"/>
+    <path fill="#347e9e" d="M10 147L30 133 62 127 75 126 93 121 123 125 138 131 154 130 179 125 203 121 231 126 261 107 340 116V151H10Z"/>
+
+    <!-- Distant waterfront -->
+    <path fill="#72bdcb" d="M102 140V128H109V132H114V120H122V115H129V126H133V118H139V110H148V116H155V122H167V107H175V114H181V109H191V123H202V116H215V127H223V99H228V93H235V99H241V107H255V95H265V114H300V88H315V110H322V99H346V145Z"/>
+    <path fill="#f6f2df" d="M133 118H139V120H133ZM114 121H118V130H114ZM180 108H186V119H180ZM225 97H229V119H225Z"/>
+    <path fill="#275984" d="M92 146V135H109V138H122V130H129V137H133V121H138V137H156V124H165V132H178V120H192V107H201V129H217V122H226V112H239V119H244V98H268V110H276V125H328V80H337V93H344V152Z"/>
+    <path fill="#428fae" d="M110 130H116V141H110ZM119 127H125V139H119ZM140 119H147V138H140ZM178 121H187V139H178ZM191 108H197V129H191Z"/>
+
+    <!-- Downtown towers -->
+    <g>
+      <path fill="#214975" d="M279 143V80L285 78V70L292 67 301 70V76L307 79V144Z"/>
+      <path fill="#36749c" d="M279 80L285 78V70L292 67V141H279Z"/>
+      <path fill="#173862" d="M292 67L301 70V76L307 79V143H292Z"/>
+      <path fill="none" stroke="#8bd3d8" stroke-width="1.4" d="M281 82V121M286 72V112M290 70V120"/>
+      <path stroke="#34638a" stroke-width="1.2" d="M296 71V116M301 79V112M305 81V108"/>
+      <path fill="#6698b3" d="M306 140V90L317 85 326 90V139Z"/>
+      <path fill="#275884" d="M317 85L326 90V140H317Z"/>
+      <path fill="#bee5dc" d="M307 90L317 85V89L307 94Z"/>
+      <path fill="none" stroke="#9adae0" stroke-width="1.2" d="M308 98L315 95M308 103L315 100M308 108L315 105M308 113L315 110"/>
+      <path fill="#22517c" d="M250 144V94L255 89V84H260V79H267V84H272V90L277 94V144Z"/>
+      <path fill="#73c2d1" d="M250 94L255 89V84H260V79H263V144H250Z"/>
+      <path fill="#faf8df" d="M250 94L255 88V84H260V79H264V82H262V87H257V91L250 97Z"/>
+      <path fill="#3e82a5" d="M254 97H257V125H254ZM260 91H262V123H260ZM266 91H269V122H266ZM272 97H274V124H272Z"/>
+      <path fill="#1a456f" d="M230 143V114L243 109 251 113V143ZM268 139V119L280 114 291 118V147Z"/>
+      <path fill="url(#sea-glass)" d="M230 114L243 109V143H230ZM268 119L280 114V143H268Z"/>
+      <path fill="none" stroke="#b8eeee" stroke-width="1.5" d="M233 117L240 114M233 122L240 119M233 127L240 124M233 132L240 129M271 122L278 119M271 127L278 124M271 132L278 129"/>
+      <path fill="#306685" d="M165 142V114L168 110 172 96 177 110 180 114V142Z"/>
+      <path fill="#e6f5e7" d="M165 114L169 111 172 96V141H165Z"/>
+      <path fill="#225579" d="M168 110L172 96 177 110ZM165 113H180V115H165Z"/>
+      <path stroke="#65a2b1" stroke-width="1.4" d="M167 118V134M170 118V134M175 118V134"/>
+    </g>
+    <!-- Narrow waterfront and observation wheel -->
+    <path fill="#276480" d="M111 145L117 140H130L135 144 148 140 164 139 181 131H194V126H202V139H221L227 130H237V136H244V131H258V137H267V130H275V146H296V115H307V123H314V116H328V105H340V158L163 149Z"/>
+    <g transform="translate(150 133)">
+      <g fill="none" stroke="#eafafd">
+        <use xlink:href="#sea-spokes" stroke-width=".75"/>
+        <use xlink:href="#sea-spokes" stroke-width=".7" transform="rotate(22.5)"/>
+        <circle r="13" stroke-width="1.65"/>
+      </g>
+      <circle r="13.65" fill="none" stroke="#165078" stroke-width="2.5" stroke-linecap="round" stroke-dasharray=".5 4.86"/>
+      <path d="M-5 14L0 0 6 14" fill="none" stroke="#f8f2d7" stroke-width="1.9"/>
+      <circle r="2" fill="#ffc270"/>
+    </g>
+    <path fill="#133a65" d="M106 145H126V142H136V145H155L164 137H177L183 141V136H193V132H207V142H236V139H246V135H262V139H286V127H305V139H319V122H342V155H106Z"/>
+    <path fill="#f8ad6b" d="M130 142L136 138H146L149 142ZM157 142L163 137H176L182 142ZM184 141L190 136H204L208 141ZM237 143L242 139H257L262 143Z"/>
+    <path stroke="#b0e3dd" stroke-width="2" stroke-dasharray="3 3" d="M124 145H147M161 145H201M230 146H277M289 133H306"/>
+
+    <!-- Space Needle -->
+    <g transform="translate(213 0)">
+      <path fill="#163f62" d="M-3 66H3L4 151H-4Z"/>
+      <path fill="#94d5d3" d="M-2 66H0V151H-2Z"/>
+      <path fill="#ffaf54" d="M-.7 91H1.6V103H-.7Z"/>
+      <path fill="#18426b" d="M-15 61H-8C-4 82-4 90-5 103L-12 149H-19C-11 116-5 90-15 61ZM15 61H8C4 82 4 90 5 103L12 149H19C11 116 5 90 15 61Z"/>
+      <path fill="#fff3cf" d="M-13 64H-10C-4 89-6 106-15 147H-18C-9 106-6 89-13 64ZM9 64H11C5 93 9 111 15 147H12C7 110 3 92 9 64Z"/>
+      <path fill="#2c6885" d="M-9 89H9L8 93H-8ZM-12 127H12L13 131H-13Z"/>
+      <path d="M-9 89H9M-12 127H12" stroke="#c4eceb" stroke-width="1.2"/>
+      <path fill="#17416b" d="M-1 24L0 13 1 24 2 28 2.5 41H-2.5L-2 28Z"/>
+      <path fill="#f68652" d="M-.85 21L0 12 1 21Z"/>
+      <path stroke="#245071" stroke-width="1.4" d="M-3 30H3M-4 38H4"/>
+      <path fill="#1c4d72" d="M-25 50Q-14 46-9 42L-7 39H7L9 42Q14 46 25 50L18 57 16 62Q14 65 9 66H-9Q-14 65-16 62L-18 57Z"/>
+      <path fill="#ffa451" d="M-22 49Q-12 46-8 42H8Q13 46 22 49Z"/>
+      <path fill="#ffd990" d="M-21 49L-9 43H1L-6 49Z"/>
+      <path fill="#f9fae8" d="M-26 49Q0 47 26 49L23 52Q0 50-23 52Z" stroke="#37708d" stroke-width=".45"/>
+      <path fill="#0d365b" d="M-23 52Q0 50 23 52L18 57Q0 59-18 57Z"/>
+      <path fill="#85d4e8" d="M-19 52H-15L-13 56H-16ZM-12 52H-8L-7 56H-10ZM-5 52H-2V56H-4Z"/>
+      <path fill="#d5f0ee" d="M-22 56Q0 59 22 56L20 59Q0 62-20 59Z"/>
+      <path fill="#76a7bc" d="M-16 60Q0 62 16 60L12 63Q0 65-12 63Z"/>
+      <path fill="#174263" d="M-12 65Q0 66 12 65L8 68H-8Z"/>
+    </g>
+    <!-- Elliott Bay, ripples and a double-ended ferry -->
+    <path fill="url(#sea-water)" d="M0 144L88 143 143 147 248 150 340 151V180H0Z"/>
+    <path fill="#2881a6" d="M86 144H137L214 148 278 150 316 155 251 154 236 157 216 154H164L178 152 120 149 155 149ZM188 160L220 157 245 160 266 158 324 166 207 168 233 164Z"/>
+    <path fill="#1b6793" d="M160 149H251L276 154 204 152 214 151ZM159 157H196L173 159 210 161 166 160ZM198 176L231 171 273 172 245 176Z"/>
+    <path fill="#c0f3f0" d="M49 147H120L73 149ZM55 157L86 156 76 158ZM120 152L168 151 143 153ZM136 164L152 163 179 165 145 165ZM191 155H223L202 157ZM129 175L184 171 169 174ZM4 171L80 169 101 171Z"/>
+    <path fill="#ffe6a4" d="M74 151L126 149 107 151ZM94 154H112L100 156ZM90 175H134L103 177ZM147 156H167L158 157Z"/>
+    <path fill="#1a7497" d="M94 166L138 165 129 167 111 168ZM145 169L158 167 165 168ZM211 151L227 152 220 153Z"/>
+    <path fill="#eff9ed" d="M175 167H199L185 168ZM162 152H177L171 153ZM212 158H228L218 159ZM101 173L117 171 130 172Z"/>
+    <g transform="translate(110 159)">
+      <path fill="#f6ffff" opacity=".95" d="M-65 6L-19 3 21 4 28 6H-23L-10 8Z"/>
+      <path fill="#185374" d="M-25-1H25L20 5H-20Z"/>
+      <path fill="#fff8e1" d="M-22 0V-5H-17V-10H-10V-8H10V-10H17V-5H22V0Z"/>
+      <path fill="#286284" d="M-16-9H-11V-7H-16ZM11-9H16V-7H11ZM-20-4H20V-2H-20Z"/>
+      <path stroke="#fff8e1" stroke-width="1" stroke-dasharray="1 4" d="M-16-3H17"/>
+      <path fill="#116e7f" d="M-23 0H23L21 2H-21Z"/>
+      <path stroke="#236383" stroke-width="1.3" d="M-14-10V-14M14-10V-14M-4-8V-11M3-8V-11"/>
+    </g>
+
+    <!-- Evergreen shore -->
+    <path fill="#1d6878" d="M171 180Q195 170 216 169L248 160 269 156 286 149 312 148 342 135V180Z"/>
+    <g fill="#237e85">
+      <use xlink:href="#sea-fir" transform="translate(248 164) scale(.54)"/>
+      <use xlink:href="#sea-fir" transform="translate(258 163) scale(.71)"/>
+      <use xlink:href="#sea-fir" transform="translate(273 159) scale(.52)"/>
+      <use xlink:href="#sea-fir" transform="translate(299 157) scale(.94)"/>
+      <use xlink:href="#sea-fir" transform="translate(331 149) scale(1.49)"/>
+    </g>
+    <path fill="#104365" d="M182 180L209 175Q226 168 248 168Q268 158 282 160L304 146 343 136V180Z"/>
+    <g fill="#0d3d5d">
+      <use xlink:href="#sea-fir" transform="translate(231 174) scale(.45)"/>
+      <use xlink:href="#sea-fir" transform="translate(242 172) scale(.51)"/>
+      <use xlink:href="#sea-fir" transform="translate(263 168) scale(.59)"/>
+      <use xlink:href="#sea-fir" transform="translate(283 168) scale(.94)"/>
+      <use xlink:href="#sea-fir" transform="translate(291 163) scale(.73)"/>
+      <use xlink:href="#sea-fir" transform="translate(308 163) scale(1.18)"/>
+      <use xlink:href="#sea-fir" transform="translate(319 166) scale(.96)"/>
+      <use xlink:href="#sea-fir" transform="translate(339 162) scale(1.55)"/>
+    </g>
+    <path fill="#227080" d="M238 174L266 165 280 164 273 166ZM293 162L305 157 316 158 302 160Z"/>
+    <path fill="#102f54" d="M234 181Q254 167 285 168L309 158 322 160 345 152V181Z"/>
+  </g>
+</svg>

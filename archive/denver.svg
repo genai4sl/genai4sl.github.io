@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340" height="180" viewBox="0 0 340 180" aria-hidden="true">
+  <defs>
+    <linearGradient id="den-fade">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".10" stop-color="#fff" stop-opacity=".015"/>
+      <stop offset=".22" stop-color="#fff" stop-opacity=".36"/>
+      <stop offset=".37" stop-color="#fff" stop-opacity="1"/>
+    </linearGradient>
+    <mask id="den-edge" maskUnits="userSpaceOnUse" x="0" y="0" width="340" height="180">
+      <path fill="url(#den-fade)" d="M0 0H340V180H0Z"/>
+    </mask>
+    <linearGradient id="den-sun" x2="0" y2="1">
+      <stop stop-color="#ffda81"/><stop offset="1" stop-color="#ff9566"/>
+    </linearGradient>
+    <linearGradient id="den-snow" x2=".16" y2="1">
+      <stop stop-color="#fffbed"/><stop offset="1" stop-color="#e1d9f9"/>
+    </linearGradient>
+    <linearGradient id="den-ridge" x2=".28" y2="1">
+      <stop stop-color="#7d78c1"/><stop offset="1" stop-color="#c4b7e7"/>
+    </linearGradient>
+    <linearGradient id="den-glass" x2=".2" y2="1">
+      <stop stop-color="#a09bdf"/><stop offset="1" stop-color="#6565ad"/>
+    </linearGradient>
+    <linearGradient id="den-gold" x2="1" y2=".16">
+      <stop stop-color="#ed953a"/><stop offset=".26" stop-color="#ffdd73"/>
+      <stop offset=".57" stop-color="#ffb438"/><stop offset="1" stop-color="#dd7338"/>
+    </linearGradient>
+    <path id="den-pine" d="M0-47L3-35 2-36 5-30 3-31 7-23 4-24 8-16 5-17 10-10 6-11 11-5 1-6 1 0H-1L-2-6-11-4-6-11-9-10-4-18-8-16-3-25-6-23-2-32-4-31Z"/>
+    <path id="den-bird" d="M0 0Q4.4-.6 7.3 2.4Q10.1-2 16-1.6Q10.8-.4 7.5 4.9Q4.3 1.5 0 0Z"/>
+    <g id="den-aspen">
+      <path fill="#d86f4c" d="M-1-7C-9-6-12-11-10-16Q-12-19-8-24Q-7-28-4-28Q1-34 6-28Q11-26 9-20Q14-16 10-11Q10-7 5-8Q2-5-1-7Z"/>
+      <path fill="#ffa658" d="M-9-11Q-12-13-10-16Q-12-21-8-24Q-8-28-4-28Q0-34 6-28Q11-25 7-20L5-21Q4-17 0-17L-5-13Z"/>
+      <path fill="#ffda7f" d="M-10-16Q-12-21-8-24Q-7-29-4-28Q0-34 6-28Q0-28-2-23Q-7-23-7-18Z"/>
+      <path fill="#583e72" d="M-1 1L-1-12-6.5-19-1-15 0-25 1-17 6-21 1-14 1-10 7-14 1-8 1.5 1Z"/>
+    </g>
+    <g id="den-column">
+      <path fill="#b6a8d7" d="M-3 0H3V3H2V19H3V22H-3V19H-2V3H-3Z"/>
+      <path fill="#fff2d6" d="M-3 0H2V2H-3ZM-2 3H.7V19H-2ZM-3 20H2V22H-3Z"/>
+    </g>
+  </defs>
+  <g mask="url(#den-edge)">
+    <!-- Long layers of cloud above the Front Range -->
+    <circle cx="193" cy="56" r="23" fill="url(#den-sun)"/>
+    <g fill="#fff" opacity=".97">
+      <path d="M38 56Q49 52 64 52C71 45 81 44 85 47Q98 30 112 46Q124 44 130 51L150 54Z"/>
+      <path d="M139 35L155 33Q160 28 167 30Q178 17 188 30Q199 29 201 33L214 35Z" opacity=".8"/>
+      <path d="M193 54Q204 51 214 51Q221 44 229 48Q237 41 244 48L253 51Z"/>
+      <path d="M283 53Q295 50 301 50Q309 41 318 46Q329 30 347 37V53Z"/>
+    </g>
+    <g fill="#53538c">
+      <use xlink:href="#den-bird" transform="translate(111 32) rotate(-13) scale(.77)"/>
+      <use xlink:href="#den-bird" transform="translate(126 38) rotate(-4) scale(.54)"/>
+      <use xlink:href="#den-bird" transform="translate(233 29) rotate(9) scale(.88)"/>
+    </g>
+
+    <!-- Snow in the couloirs, warm western faces and blue shadow planes -->
+    <path fill="#c2bce7" d="M12 113L59 88 74 81 86 70 96 66 106 56 126 73 154 80 170 66 192 81 207 66 219 60 234 72 249 63 261 68 288 57 301 67 314 62 326 54 346 73V140H12Z"/>
+    <path fill="#fff8ef" d="M68 88L87 70 97 65 106 55 117 65 124 72 109 65 113 72 104 64 93 79 96 71ZM206 69L219 59 231 70 221 67 219 64 214 70 215 65ZM307 72L326 53 337 63 344 73 328 60 324 67 323 62Z"/>
+    <path fill="url(#den-ridge)" d="M33 117L74 100 96 80 103 80 118 68 121 62 127 65 144 46 149 42 151 43 155 39 161 48 166 50 178 67 184 64 195 75 202 77 214 70 221 74 239 60 246 66 249 66 258 77 273 83 285 72 296 76 303 70 317 76 330 70 344 77V133H33Z"/>
+    <path fill="url(#den-snow)" d="M81 99L96 80 103 80 118 68 121 62 127 65 145 45 149 41 151 43 155 38 161 48 167 51 178 67 185 64 195 75 184 70 186 76 171 65 168 67 159 54 155 51 151 65 148 61 135 81 139 67 129 72 117 86 122 73 110 85 101 85ZM205 77L214 70 221 74 239 59 246 66 249 66 258 77 244 70 239 64 234 75 234 68 223 81 217 77Z"/>
+    <path fill="#ffc4a0" d="M105 79L121 62 127 65 119 66 116 73ZM126 66L144 45 149 41 146 50 141 53 132 65ZM149 54L155 38 156 46ZM221 74L239 59 227 73Z"/>
+    <path fill="#6b67aa" d="M155 47L160 51 168 65 167 61 177 74 169 69 174 82 161 66 157 70 159 60 154 57ZM130 67L142 55 134 69 127 73ZM145 64L142 79 132 89ZM167 84L178 75 186 81 196 80 215 91 167 97ZM233 83L240 68 243 79 248 76 267 91Z"/>
+    <path fill="#a99cda" d="M12 129L57 102 81 94 96 95 111 87 122 90 139 84 146 86 155 77 160 74 169 84 187 87 211 81 220 84 244 76 263 88 282 81 299 84 317 77 343 88V142H12Z"/>
+    <path fill="#8179bc" d="M0 134L49 121 70 111 88 108 100 102 113 99 125 95 140 100 151 94 164 100 197 94 223 104 255 85 271 93 286 95 299 88 311 93 329 86 343 89V151H0Z"/>
+    <path fill="#bfacd9" d="M136 99L159 75 151 91 163 86 159 99ZM272 94L285 78 285 84 290 83Z"/>
+    <path fill="#645c9b" d="M12 142Q32 133 55 131L80 118 102 113 127 103 140 107 166 99 201 108 238 100 254 95 290 110 306 104 330 99 340 101V154H12Z"/>
+    <path fill="#f9dfeb" opacity=".79" d="M52 105L84 99Q93 91 105 96L112 96Q124 94 133 99L149 100 113 100 98 103Z"/>
+
+    <!-- Downtown and the high, sloping roof of the Cash Register Building -->
+    <path fill="#aea7de" d="M77 148V128H92V119H101V121H106V110H119V114H126V104H135V119H149V112H157V91H169V103H177V96H192V108H199V80H211V77H216V84H223V99H230V91H244V111H291V98H305V87H320V102H330V94H341V152Z"/>
+    <path fill="#514d92" d="M97 147V131H108V121H117V131H122V113H135V126H148V116H153V109H171V119H182V110H198V101H214V94H228V84H241V105H252V147ZM292 138V92L306 86 316 91V147ZM318 139V105H324V95L334 91 342 95V146Z"/>
+    <path fill="#ccc5eb" d="M105 114H109V129H105ZM128 106H133V126H128ZM228 84H234V115H228ZM298 92L306 87V123H298ZM325 96L334 92V119H325Z"/>
+    <path d="M308 90V115M312 91V115M232 88V103M236 88V100" stroke="#887db9" stroke-width="1.45"/>
+    <path fill="#373b77" d="M192 143V75L205 70 216 73V144Z"/>
+    <path fill="url(#den-glass)" d="M192 75L205 70V144H192Z"/>
+    <path fill="#f6dab8" d="M192 75L205 70V73L192 78Z"/>
+    <path fill="none" stroke="#d5cff6" stroke-width="1.35" d="M195 79V114M199 78V114M203 76V114"/>
+    <path stroke="#7771ae" stroke-width="1.4" d="M209 75V112M213 77V107"/>
+    <path fill="#464685" d="M155 133V87Q155 76 164 76H177Q189 78 189 97V133Z"/>
+    <path fill="#c78c9c" d="M155 87Q155 76 164 76H176Q168 78 168 89V134H155Z"/>
+    <path fill="#ffd09b" d="M155 87Q155 76 164 76H176Q172 77 170 80H164Q159 80 158 87Z"/>
+    <path d="M158 88V127M162 83V127M166 82V127" stroke="#754f89" stroke-width="1.4"/>
+    <path fill="none" stroke="#af93c1" stroke-width="1.45" d="M170 85H184M169 90H187M169 95H189M169 100H189M169 105H189M169 110H189M169 115H189"/>
+    <path fill="#484986" d="M137 145V101L141 97 145 85 149 97 153 101V145Z"/>
+    <path fill="#f8dcb7" d="M137 101H149V142H137Z"/>
+    <path fill="#4a457b" d="M136 101L140 96H150L154 101ZM136 111H154V114H136Z"/>
+    <circle cx="143" cy="106" r="3.6" fill="#ffefca" stroke="#5e568c" stroke-width="1.2"/>
+    <path d="M143 103.7V106L145 107M140 116V139M143 116V139M146 116V139" fill="none" stroke="#6963a3" stroke-width="1.5"/>
+    <path fill="#33386f" d="M64 152V136H86V132H95V127H112V137H128V126H139V139H150V120H166V135H177V116H187V109L202 105 213 110V123H226V119H246V154Z"/>
+    <path fill="#7268a7" d="M89 133H96V151H89ZM98 130H108V146H98ZM114 122L127 119V147H114ZM151 120L159 117V138H151ZM177 116H184V142H177ZM187 109L202 105V139H187Z"/>
+    <path stroke="#e4c4bb" stroke-width="1.8" stroke-dasharray="3 3" d="M102 137H127M152 125H166M152 130H166M190 114H208M190 120H208M190 126H208"/>
+    <path fill="#242e66" d="M127 154V140H160V135H171V129H184V140H194V129H210V111H218V105H231V141H244V155Z"/>
+    <!-- Colorado State Capitol, central lantern, gold leaf and stone drum -->
+    <g transform="translate(269 0)">
+      <path fill="#88565f" d="M-.8 36V23H.8V36Z"/>
+      <path fill="#ffb342" d="M-3 27L0 19 3 27 1.5 29H-1.5Z"/>
+      <path fill="#6c5072" d="M-5 33H5V43H-5Z"/>
+      <path fill="#ffcd5a" d="M-6 33Q-5 28 0 28Q5 28 6 33Z"/>
+      <path fill="#fff3ca" d="M-4 34H-2V42H-4ZM-1 34H1V42H-1Z"/>
+      <path fill="#b16b41" d="M-7 40H7L10 46H-10Z"/>
+      <path fill="url(#den-gold)" d="M-23 73C-23 61-17 49-8 44Q0 42 8 44C17 49 23 61 23 73Z"/>
+      <path fill="#fff2ab" d="M-21 69Q-19 52-7 45Q-15 53-16 69ZM-13 63Q-11 51-4 45Q-9 53-9 63Z"/>
+      <path fill="#bc613b" d="M6 44C15 47 23 60 23 72H18Q18 53 6 44Z"/>
+      <path d="M-1 45Q-4 53-4 70M3 45Q9 51 9 70M5 45Q14 52 15 70M-7 45Q-19 55-19 70" stroke="#c77139" stroke-width="1.15" fill="none"/>
+      <path fill="#e88439" d="M-21 67Q-15 66-13 68Q-9 65-5 67Q0 65 5 67Q10 65 14 68Q17 66 22 67L24 72H-24Z"/>
+      <path fill="#553d70" d="M-26 72H26L22 77V95H25V100H-25V95H-22V77Z"/>
+      <path fill="#ffd16c" d="M-26 70H26V73H-26Z"/>
+      <path fill="#e0d5eb" d="M-23 75H23V79H-23ZM-23 93H23V97H-23Z"/>
+      <path fill="#fff1c9" d="M-23 75H6V77H-23ZM-23 94H6V96H-23Z"/>
+      <path fill="none" stroke="#dfd5eb" stroke-width="2.9" d="M-20 78V95M-15 78V95M-9 78V95M-2 78V95M5 78V95M12 78V95M18 78V95"/>
+      <path fill="none" stroke="#fff8d9" stroke-width="1.35" d="M-21 78V95M-16 78V95M-10 78V95M-3 78V95M4 78V95"/>
+      <path fill="#736398" d="M-26 98H25L30 105V119H-30V105Z"/>
+      <path fill="#fbe7d1" d="M-26 98H12L15 103H-29Z"/>
+      <!-- Wings and portico -->
+      <path fill="#4d4b80" d="M-69 124L-53 110H-35L-31 106H37L42 112H56L76 124V161H-69Z"/>
+      <path fill="#766da6" d="M-65 123L-53 112H-37L-33 107H5L-19 121ZM32 108H38L43 113H57L71 124H39Z"/>
+      <path fill="#cfbedf" d="M-66 121H69V158H-66Z"/>
+      <path fill="#877bb3" d="M3 121H72V159H3Z"/>
+      <path fill="#fff1d5" d="M-69 120H-31V124H-69ZM-66 127H-33V129H-66ZM-66 141H-32V144H-66Z"/>
+      <path fill="#d7c6e4" d="M34 120H72V124H34ZM34 141H72V144H34Z"/>
+      <path fill="#5b518b" d="M-61 131H-57V140H-61ZM-52 131H-48V140H-52ZM-43 131H-39V140H-43ZM40 131H44V140H40ZM49 131H53V140H49ZM58 131H62V140H58Z"/>
+      <path fill="#353464" d="M-35 117H35V153H-35Z"/>
+      <path fill="#74659b" d="M-38 119L0 100 38 119V125H-38Z"/>
+      <path fill="#ffefd4" d="M-40 118L0 99 40 118H33L0 104-33 118ZM-39 118H39V121H-39ZM-37 123H35V126H-37Z"/>
+      <path fill="#dfc4c2" d="M-21 115L-10 112-7 114 0 108 7 114 12 112 23 115Z"/>
+      <use xlink:href="#den-column" x="-32" y="126"/>
+      <use xlink:href="#den-column" x="-23" y="126"/>
+      <use xlink:href="#den-column" x="-14" y="126"/>
+      <use xlink:href="#den-column" x="-5" y="126"/>
+      <use xlink:href="#den-column" x="5" y="126"/>
+      <use xlink:href="#den-column" x="14" y="126"/>
+      <use xlink:href="#den-column" x="23" y="126"/>
+      <use xlink:href="#den-column" x="32" y="126"/>
+      <path fill="#d0bfe1" d="M-38 148H38V151H40V155H43V161H-44V155H-41V151H-38Z"/>
+      <path fill="none" stroke="#655e92" stroke-width="1.6" d="M-42 152H40M-42 156H44M-46 160H47"/>
+    </g>
+
+    <!-- Civic Center lawns and the tree line -->
+    <path fill="#4b4682" d="M21 146Q50 135 70 136Q90 131 115 139L141 141Q148 131 157 137Q161 128 168 131Q171 123 177 126Q185 113 192 127Q203 123 209 135Q215 131 220 139Q235 144 233 157L24 171Z"/>
+    <path fill="#9180bd" d="M0 141Q54 133 99 141T211 155L290 166V180H0Z"/>
+    <path fill="#6962a6" d="M25 145Q86 142 125 151L151 158 208 160 239 156 285 164 342 169V182H24Z"/>
+    <path fill="#e7b8ac" d="M65 174Q139 169 177 159Q151 154 111 151C159 152 216 156 211 159Q210 162 175 168L151 175Z"/>
+    <path fill="#ffdaa0" d="M108 174L185 163 166 169Z"/>
+    <path fill="#413e7d" d="M15 180L20 165Q69 144 115 155L146 162 81 177ZM143 180Q182 164 227 158L253 164 303 157 345 143V180Z"/>
+    <g fill="#5e5289">
+      <use xlink:href="#den-pine" transform="translate(90 151) scale(.66)"/>
+      <use xlink:href="#den-pine" transform="translate(103 155) scale(.84)"/>
+      <use xlink:href="#den-pine" transform="translate(114 157) scale(.65)"/>
+      <use xlink:href="#den-pine" transform="translate(203 153) scale(.89)"/>
+      <use xlink:href="#den-pine" transform="translate(218 155) scale(.68)"/>
+    </g>
+    <use xlink:href="#den-aspen" transform="translate(118 157) scale(.7)"/>
+    <use xlink:href="#den-aspen" transform="translate(129 155) scale(.81 1.02)"/>
+    <use xlink:href="#den-aspen" transform="translate(190 155) scale(.72 .87)"/>
+    <use xlink:href="#den-aspen" transform="translate(200 159) scale(.82 .72)"/>
+    <use xlink:href="#den-aspen" transform="translate(298 166) scale(.96 1.08)"/>
+    <path fill="#524688" d="M92 160L122 155 137 151 170 154 145 155ZM172 157L191 153 217 156 213 159Z"/>
+    <path fill="#252f65" d="M31 181Q56 169 80 171Q103 155 120 157Q146 143 166 155Q144 158 128 170L95 181ZM138 181Q168 172 186 173Q198 154 212 157Q219 152 232 162Q246 158 255 168Q277 165 292 159Q317 151 341 146V181Z"/>
+    <g fill="#2d316b">
+      <use xlink:href="#den-pine" transform="translate(143 163) scale(.69)"/>
+      <use xlink:href="#den-pine" transform="translate(167 153) scale(.59)"/>
+      <use xlink:href="#den-pine" transform="translate(214 166) scale(1.07)"/>
+      <use xlink:href="#den-pine" transform="translate(228 166) scale(.67)"/>
+      <use xlink:href="#den-pine" transform="translate(304 168) scale(.8)"/>
+      <use xlink:href="#den-pine" transform="translate(322 168) scale(1.45)"/>
+      <use xlink:href="#den-pine" transform="translate(337 164) scale(1.71)"/>
+    </g>
+    <path fill="#524987" d="M175 176L203 168 222 169 208 171ZM241 171L265 166 275 168 257 169Z"/>
+    <path fill="#1e2754" d="M206 181Q216 174 232 177Q254 169 269 173L305 167 326 155 342 157V181Z"/>
+  </g>
+</svg>
